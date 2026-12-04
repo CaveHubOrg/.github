@@ -80,6 +80,7 @@ A **theme engine**, 17 app icons, custom profile banners, and a 10-foot **Big Pi
 | **Cave Desktop** | The app | ![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black) ![Rust](https://img.shields.io/badge/Rust-core-DEA584?style=flat-square&logo=rust&logoColor=black) ![mpv](https://img.shields.io/badge/libmpv-player-691F69?style=flat-square&logo=mpv&logoColor=white) |
 | **Cave API** | Accounts, sync, profiles and app updates | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
 | **Cave Website** | Profiles, leaderboard and live watching at [cavehub.top](https://cavehub.top) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **Cave Actions** | Our own CI runners and build tooling | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-self--hosted-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![WSL](https://img.shields.io/badge/WSL-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
 
 ## 🔑 Get Cave
 
