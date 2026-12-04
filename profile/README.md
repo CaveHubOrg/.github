@@ -14,7 +14,7 @@ Discord built in, badges for everything you watch, and a theme engine that resha
 <br/>
 
 [![Website](https://img.shields.io/badge/cavehub.top-visit-E8883A?style=for-the-badge&labelColor=1a1a1a)](https://cavehub.top) &nbsp;
-![Version](https://img.shields.io/badge/version-1.4.1-E8883A?style=for-the-badge&labelColor=1a1a1a) &nbsp;
+![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcavehub.top%2Fthemes%2Fapi%2Fupdates%2Fv1%2Flatest&query=%24.stable&label=version&color=E8883A&style=for-the-badge&labelColor=1a1a1a) &nbsp;
 ![Access](https://img.shields.io/badge/access-invite%20only-D9A441?style=for-the-badge&labelColor=1a1a1a) &nbsp;
 ![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-8a8a8a?style=for-the-badge&labelColor=1a1a1a)
 
