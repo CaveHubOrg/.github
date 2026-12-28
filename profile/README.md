@@ -1,95 +1,68 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./media/cave-wordmark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./media/cave-wordmark-light.svg">
-  <img src="./media/cave-wordmark-light.svg" width="240" alt="Cave">
-</picture>
+<a href="https://cavehub.top"><img src="./media/cave-room.webp" width="100%" alt="The Cave Room: friends sitting around a fire inside a cave lit by torches, crystals and string lights, under the word Cave"></a>
 
 ### Movies, shows, anime, live TV, manga and music. One app, watched together.
 
-A desktop Stremio client with a native libmpv player, watch parties with friends,<br/>
-Discord built in, badges for everything you watch, and a theme engine that reshapes the whole app.
+Cave plays what you love in a native player, tells you what to watch first,<br/>and seats your friends around the same fire while you watch.
 
-<br/>
-
-[![Website](https://img.shields.io/badge/cavehub.top-visit-E8883A?style=for-the-badge&labelColor=1a1a1a)](https://cavehub.top) &nbsp;
-![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcavehub.top%2Fthemes%2Fapi%2Fupdates%2Fv1%2Flatest&query=%24.stable&label=version&color=E8883A&style=for-the-badge&labelColor=1a1a1a) &nbsp;
-![Access](https://img.shields.io/badge/access-invite%20only-D9A441?style=for-the-badge&labelColor=1a1a1a) &nbsp;
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-8a8a8a?style=for-the-badge&labelColor=1a1a1a)
-
-<br/>
-
-<img src="./media/cave-home.jpg" width="100%" alt="Cave home screen: Continue Watching row above a full-width trailer of today's top title">
-
-<sub>The Cave home screen: pick up where you left off, with today's top titles playing behind.</sub>
+[![Website](https://img.shields.io/badge/cavehub.top-visit-E8883A?style=for-the-badge&labelColor=1a1a1a)](https://cavehub.top) &nbsp; ![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcavehub.top%2Fthemes%2Fapi%2Fupdates%2Fv1%2Flatest&query=%24.stable&label=version&color=E8883A&style=for-the-badge&labelColor=1a1a1a) &nbsp; ![Access](https://img.shields.io/badge/access-invite%20only-D9A441?style=for-the-badge&labelColor=1a1a1a)
 
 </div>
 
-<br/>
+## Pick up where you left off
 
-## ✨ What's inside
+<img src="./media/cave-home.jpg" width="100%" alt="Cave's home screen: a Continue Watching row above a full-width trailer of one of today's top titles">
 
-<table>
-<tr>
-<td width="33%" valign="top">
+Continue Watching sits on top, with today's biggest titles playing behind it. A native **libmpv** player handles HDR, dual subtitles and intro skipping, and a **Rust** engine drops the fake streams and ranks the rest by quality.
 
-### 🎬 Watch
-A native **libmpv** player with 4K, HDR and Dolby Vision, a **Rust** engine that ranks streams, **Live TV with DVR**, an anime room, and trailers everywhere.
+## Know what to watch first
 
-</td>
-<td width="33%" valign="top">
+<img src="./media/universe-map.webp" width="100%" alt="A map of Marvel titles joined by arrows that all lead to Avengers: Doomsday, with five films already watched and the next one marked Start here">
 
-### 🍿 Together
-**Watch parties** that stay in sync, host controls, drawing on the video, chat, and one-click **Join from Discord**.
+Open a title from a big universe and Cave draws the road to it: what you have seen, what is missing, how many hours are left and where to start. Marvel, Dragon Ball, Star Wars and 16 more are mapped by hand. Other film and anime series get a map of their own automatically.
 
-</td>
-<td width="33%" valign="top">
+## See your month in crystals
 
-### 🏅 Progress
-**Badges** and levels from verified watch time, synced with **Trakt**, **Simkl** and **Letterboxd**, and a public profile on cavehub.top.
+<img src="./media/recap.webp" width="100%" alt="A monthly recap page: 59 hours watched, shown as a ring of glowing blue crystals, one for each day">
 
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+Every member has a page on [cavehub.top](https://cavehub.top) with levels, badges and a 3D recap. Each crystal is a day, and the taller it stands, the more you watched. What you share is up to you.
 
-### 📚 Read & Listen
-**Manga** with a built-in Suwayomi server and Arabic sources first, **eBooks**, and **music**.
+<sub>The recap and the Cave Room above show sample members.</sub>
 
-</td>
-<td width="33%" valign="top">
+## Everything else in the cave
 
-### 💬 Social
-Friends, live status, and **Messages** with typing indicators and read receipts. A rich **Discord** status for every kind of content.
+- **Watch together.** Synced playback, chat, drawing on the video, and a seat in the Cave Room for up to 15 people.
+- **Live TV.** Your own playlists with a full guide, catch-up, recording, and up to four channels at once.
+- **Read and listen.** Manga, eBooks and music, each with its own room.
+- **Stay in touch.** Friends, messages, and a Discord status that shows only what you allow.
+- **Bring your services.** Trakt, Simkl, MyAnimeList, AniList, Plex, Jellyfin and Emby.
+- **Make it yours.** Ready-made looks, a theme studio, and 16 languages, including Arabic with a true right-to-left layout.
 
-</td>
-<td width="33%" valign="top">
+## Where it runs
 
-### 🎨 Yours
-A **theme engine**, 17 app icons, custom profile banners, and a 10-foot **Big Picture** mode for the TV and controller.
+| Device | Status |
+|---|---|
+| **Windows** | Available, and updates itself in the background |
+| **Android phones** | Available |
+| **Android TV** | Available, for 64-bit and 32-bit devices |
+| **LG and Samsung TVs** | Experimental: webOS 22 or Tizen 7 and newer |
+| **macOS and Linux** | Supported in the code, with no package in the current release |
 
-</td>
-</tr>
-</table>
+## How it is built
 
-## 🧱 What we build
-
-| | | |
+| Project | What it does | Made with |
 |---|---|---|
-| **Cave Desktop** | The app | ![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black) ![Rust](https://img.shields.io/badge/Rust-core-DEA584?style=flat-square&logo=rust&logoColor=black) ![mpv](https://img.shields.io/badge/libmpv-player-691F69?style=flat-square&logo=mpv&logoColor=white) |
-| **Cave API** | Accounts, sync, profiles and app updates | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Cave Website** | Profiles, leaderboard and live watching at [cavehub.top](https://cavehub.top) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
-| **Cave Actions** | Our own CI runners and build tooling | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-self--hosted-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![WSL](https://img.shields.io/badge/WSL-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
+| **Cave Desktop** | The app, on every device above | Tauri 2, React, TypeScript, Rust, libmpv |
+| **Cave API** | Accounts, sync, profiles and updates | NestJS, PostgreSQL |
+| **Cave Website** | Profiles, recaps, badges and the leaderboard | Next.js |
+| **Cave Actions** | Builds and release tooling | GitHub Actions |
 
-## 🔑 Get Cave
+These repositories are private for now.
 
-Cave is **invite-only** for now. Builds and updates reach invited members with a Cave account.
+## Get Cave
+
+Cave is free and **invite-only**. Members install it once, sign in with their Cave account, and get new versions from there. To see who is already inside, visit [cavehub.top](https://cavehub.top).
 
 > [!IMPORTANT]
-> Cave is a media player and a client for the open Stremio addon protocol. It hosts, indexes, and ships no media, and it bundles no content addons. Use it with your own media and sources you are authorized to access. Cave uses Trakt but is not endorsed or certified by Trakt.
-
-<div align="center">
-<br/>
-<sub>Made with care by the CaveHub team.</sub>
-</div>
+> Cave is a media player and a client for the open Stremio addon protocol. It hosts, indexes and ships no media, and it bundles no content addons. Use it with your own media and sources you are authorized to access. Cave is not affiliated with or endorsed by Stremio, and it uses Trakt but is not endorsed or certified by Trakt.
